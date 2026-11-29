@@ -16340,14 +16340,14 @@
   "md5": "286e688b28c4e2218ce8d9c11bf7b8bf",
   "size": 6944288785,
   "origin": "oxygen-updater",
-  "ok": false,
+  "ok": true,
   "android_version": "16",
-  "linux_version": null,
-  "kernel_release": null,
-  "build": null,
-  "compiler": null,
-  "source": null,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "linux_version": "Linux version 5.10.246-android12-9-o-g7f5875ef8cc9-dirty (build-user@build-host) (Android (7284624, based on r416183b) clang version 12.0.5 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee), LLD 12.0.5 (/buildbot/src/android/llvm-toolchain/out/llvm-project/lld c935d99d7cf2016289302412d708641d52d2f7ee)) #1 SMP PREEMPT Tue Nov 10 12:45:08 UTC 2026",
+  "kernel_release": "5.10.246-android12-9-o-g7f5875ef8cc9-dirty",
+  "build": "#1 SMP PREEMPT Tue Nov 10 12:45:08 UTC 2026",
+  "compiler": "Android (7284624, based on r416183b) clang version 12.0.5 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee), LLD 12.0.5 (/buildbot/src/android/llvm-toolchain/out/llvm-project/lld c935d99d7cf2016289302412d708641d52d2f7ee)",
+  "source": "payload.bin",
+  "error": null
  },
  {
   "id": "q-8687c548eb9797cc5fda",

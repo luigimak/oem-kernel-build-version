@@ -352,7 +352,7 @@
 | OnePlus | PAD | OPD2203 | EU<br>GLO | A16 | OPD2203_16.0.5.1200(EX01) | `5.10.236-android12-9-o-ga863465987af` | `#1 SMP PREEMPT Fri Jul 17 15:37:26 UTC 2026` |
 | OnePlus | PAD | OPD2407 | CN | A16 | OPD2407_16.0.5.1301(CN01) | `6.1.157-android14-11-o-ga55e23467c6c` | `#1 SMP PREEMPT Mon Sep 21 07:26:02 UTC 2026` |
 | OnePlus | PAD | OPD2203 | EU<br>GLO<br>IN | A16 | OPD2203_16.0.5.1301(EX01) | `5.10.246-android12-9-o-gd331316709c7` | `#1 SMP PREEMPT Mon Oct 12 08:54:59 UTC 2026` |
-| OnePlus | PAD | OPD2203 | GLO<br>IN | A16 | OPD2203_16.0.5.1302(EX01) | `5.10.246-android12-9-o-g7f5875ef8cc9-dirty` | `#1 SMP PREEMPT Tue Nov 10 12:45:08 UTC 2026` |
+| OnePlus | PAD | OPD2203 | EU<br>GLO<br>IN | A16 | OPD2203_16.0.5.1302(EX01) | `5.10.246-android12-9-o-g7f5875ef8cc9-dirty` | `#1 SMP PREEMPT Tue Nov 10 12:45:08 UTC 2026` |
 | OnePlus | PAD 2 | OPD2403 | EU<br>GLO<br>IN | A14 | OPD2403_14.1.0.602(EX01) | `6.1.75-android14-11-o-gbda7583d3e7e` | `#1 SMP PREEMPT Mon Oct 14 13:48:22 UTC 2024` |
 | OnePlus | PAD 2 | OPD2403 | EU<br>IN | A16 | OPD2403_16.0.0.202(EX01) | `6.1.118-android14-11-o-gde312cf5bc85` | `#1 SMP PREEMPT Wed Aug 20 07:17:20 UTC 2025` |
 | OnePlus | PAD 2 | OPD2403 | EU<br>GLO<br>IN | A15 | OPD2403_15.0.0.1301(EX01) | `6.1.118-android14-11-o-g2b8edc801b38` | `#1 SMP PREEMPT Mon Aug 25 13:49:08 UTC 2025` |

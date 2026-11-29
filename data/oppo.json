@@ -33128,14 +33128,14 @@
   "md5": "c3a4ab418b1f276185776b27dfb2bde1",
   "size": 7787158005,
   "origin": "oxygen-updater",
-  "ok": false,
+  "ok": true,
   "android_version": "16",
-  "linux_version": null,
-  "kernel_release": null,
-  "build": null,
-  "compiler": null,
-  "source": null,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "linux_version": "Linux version 6.6.118-android15-8-o-g231073697f24-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Mon Nov  9 14:14:53 UTC 2026",
+  "kernel_release": "6.6.118-android15-8-o-g231073697f24-4k",
+  "build": "#1 SMP PREEMPT Mon Nov  9 14:14:53 UTC 2026",
+  "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
+  "source": "payload.bin",
+  "error": null
  },
  {
   "id": "ou-e40ceb507db5d122bb97",
@@ -37412,14 +37412,14 @@
   "md5": "617a66b9a5d6c048ae3a68142661ed69",
   "size": 6799454783,
   "origin": "oxygen-updater",
-  "ok": false,
+  "ok": true,
   "android_version": "16",
-  "linux_version": null,
-  "kernel_release": null,
-  "build": null,
-  "compiler": null,
-  "source": null,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "linux_version": "Linux version 6.6.127-android15-8-g1a029ed73e0c-ab15135097-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Wed Apr  1 13:57:24 UTC 2026",
+  "kernel_release": "6.6.127-android15-8-g1a029ed73e0c-ab15135097-4k",
+  "build": "#1 SMP PREEMPT Wed Apr  1 13:57:24 UTC 2026",
+  "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
+  "source": "payload.bin",
+  "error": null
  },
  {
   "id": "ou-76692785ffbd45746b82",
