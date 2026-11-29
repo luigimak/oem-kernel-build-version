@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Android kernel build versions by brand</title>
-<meta name="description" content="Linux kernel version and build of OnePlus, OPPO, Realme, Xiaomi, POCO, Redmi, Nothing, Motorola and Lenovo firmware, extracted from the firmware packages.">
+<meta name="description" content="Linux kernel version and build of OnePlus, OPPO, Realme, Xiaomi, POCO, Redmi, Nothing, Motorola, Lenovo and Google Pixel firmware, extracted from the firmware packages.">
 <style>
 :root {
   --bg: #fff; --fg: #1b1f24; --muted: #59636e; --line: #d0d7de; --head: #f6f8fa; --hover: #f3f6fa;
@@ -58,7 +58,7 @@ footer { color: var(--muted); margin-top: 16px; font-size: .9rem; }
 <body>
 <main>
   <h1>Android kernel build versions</h1>
-  <p class="sub">Linux kernel and build of OnePlus, OPPO, Realme, Xiaomi, POCO, Redmi, Nothing, Motorola and Lenovo firmware, read from the firmware packages.
+  <p class="sub">Linux kernel and build of OnePlus, OPPO, Realme, Xiaomi, POCO, Redmi, Nothing, Motorola, Lenovo and Google Pixel firmware, read from the firmware packages.
     <a href="https://github.com/luigimak/oem-kernel-build-version">Source and method on GitHub</a>.</p>
   <p class="app"><strong>Android app:</strong> choose your device and get a notification when new firmware appears for it.
     <a href="https://github.com/luigimak/oem-kernel-build-version/releases/latest">Download the APK</a>.
@@ -88,7 +88,7 @@ footer { color: var(--muted); margin-top: 16px; font-size: .9rem; }
   <footer>Click a row for details. Data: <a href="oneplus.json">oneplus.json</a>, <a href="oppo.json">oppo.json</a>,
     <a href="realme.json">realme.json</a>, <a href="xiaomi.json">xiaomi.json</a>, <a href="poco.json">poco.json</a>,
     <a href="redmi.json">redmi.json</a>, <a href="nothing.json">nothing.json</a>, <a href="motorola.json">motorola.json</a>,
-    <a href="lenovo.json">lenovo.json</a>, refreshed daily.</footer>
+    <a href="lenovo.json">lenovo.json</a>, <a href="google.json">google.json</a>, refreshed daily.</footer>
 </main>
 
 <script>
@@ -104,6 +104,7 @@ const BRANDS = [
   { key: "nothing", label: "Nothing" },
   { key: "motorola", label: "Motorola" },
   { key: "lenovo", label: "Lenovo" },
+  { key: "google", label: "Google" },
 ];
 const COLUMNS = [
   { key: "brand", label: "Brand" },

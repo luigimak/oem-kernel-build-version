@@ -120,6 +120,8 @@ def cmd_discover(a):
     for brand in brands.select(a.brand):
         if brand.lolinet:
             _discover_lolinet(a, brand, cat, by_id, by_key)
+        elif brand.pixel:
+            _discover_pixel(brand, cat, by_id, by_key, a)
         elif brand.pulse:
             _discover_brand(a, brand, cat, by_id, by_key, letters, oq)
         elif a.brand != "all":                         # its firmware only comes from the catalog or an archive
@@ -133,9 +135,21 @@ def _discover_lolinet(a, brand: Brand, cat: dict, by_id: dict, by_key: dict) -> 
     from . import lolinet
 
     since = datetime.date.today() - datetime.timedelta(days=a.lolinet_days) if a.lolinet_days > 0 else None
+    _add_listed(a, brand, cat, by_id, by_key, lolinet.releases(brand, since), "lolinet")
+
+
+def _discover_pixel(brand: Brand, cat: dict, by_id: dict, by_key: dict, a) -> None:
+    """Add the firmware Google's page of full OTA images lists (the whole page, one request) to the local catalog."""
+    from . import pixel
+
+    _add_listed(a, brand, cat, by_id, by_key, pixel.releases(brand), "Google")
+
+
+def _add_listed(a, brand: Brand, cat: dict, by_id: dict, by_key: dict, rels: list[dict], source: str) -> None:
+    """Add the releases a listing gives to the local catalog; the link of a known firmware is kept current."""
     done = {normalize.firmware_key(r) for r in _load_results(_path(a, brand), brand).values()}
     added = 0
-    for rel in lolinet.releases(brand, since):
+    for rel in rels:
         key = normalize.firmware_key(rel)
         if key in by_key:                              # known firmware: keep the link current
             by_id[by_key[key]]["source_url"] = rel["source_url"]
@@ -144,11 +158,11 @@ def _discover_lolinet(a, brand: Brand, cat: dict, by_id: dict, by_key: dict) -> 
         by_key[key] = rel["id"]
         if key not in done:
             added += 1
-            print(f"  + {rel['device']} {rel['region']} {rel['version']}  [lolinet]", file=sys.stderr)
+            print(f"  + {rel['device']} {rel['region']} {rel['version']}  [{source}]", file=sys.stderr)
     cat["releases"] = list(by_id.values())
     with open(a.catalog, "w", encoding="utf-8") as f:
         json.dump(cat, f, ensure_ascii=False)
-    print(f"{brand.label}: new releases from lolinet: {added}")
+    print(f"{brand.label}: new releases from {source}: {added}")
 
 
 def _discover_brand(a, brand: Brand, cat: dict, by_id: dict, by_key: dict, letters: dict, oq) -> None:

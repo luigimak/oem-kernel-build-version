@@ -43,7 +43,7 @@ class FirmwareTest {
   @Test
   fun `every brand has the key of its data file and a distinct label`() {
     assertEquals(
-      listOf("oneplus", "oppo", "realme", "xiaomi", "poco", "redmi", "nothing", "motorola", "lenovo"),
+      listOf("oneplus", "oppo", "realme", "xiaomi", "poco", "redmi", "nothing", "motorola", "lenovo", "google"),
       Brand.entries.map { it.key },
     )
     assertEquals(Brand.entries.size, Brand.entries.map { it.label }.toSet().size)

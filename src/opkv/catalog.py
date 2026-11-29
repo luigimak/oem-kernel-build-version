@@ -1,4 +1,4 @@
-"""Load catalog.json (releases list) and keep the entries of one brand (OnePlus, OPPO, Realme, Xiaomi, ..., Motorola, Lenovo)."""
+"""Load catalog.json (releases list) and keep the entries of one brand (OnePlus, OPPO, Realme, Xiaomi, ..., Motorola, Lenovo, Google)."""
 from __future__ import annotations
 
 import json
@@ -80,6 +80,10 @@ def is_motorola(rel: dict) -> bool:
 
 def is_lenovo(rel: dict) -> bool:
     return rel.get("device", "").upper().startswith("LENOVO ")
+
+
+def is_google(rel: dict) -> bool:
+    return rel.get("device", "").upper().startswith("PIXEL ")
 
 
 XIAOMI_CDN = "https://bigota.d.miui.com/"

@@ -17,6 +17,7 @@ enum class Brand(val key: String, val label: String) {
   NOTHING("nothing", "Nothing"),
   MOTOROLA("motorola", "Motorola"),
   LENOVO("lenovo", "Lenovo"),
+  GOOGLE("google", "Google"),
 }
 
 /** A row of `data/<brand>.json`. Every field is optional so a new or missing field never breaks the whole file. */
