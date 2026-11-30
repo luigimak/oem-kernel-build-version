@@ -420,6 +420,27 @@
   "error": null
  },
  {
+  "id": "f11dd36f27c21a71f0fa77c3",
+  "brand": "Redmi",
+  "device": "15C 5G",
+  "region": "EEA",
+  "model": "TORNADO",
+  "version": "OS3.0.307.0.WPOEUXM",
+  "ota_version": "tornado_eea_global-ota_full-OS3.0.307.0.WPOEUXM-user-16.0-0e67085153",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 5718911636,
+  "origin": "catalog",
+  "ok": true,
+  "android_version": "16",
+  "linux_version": "Linux version 5.15.194-android13-8-00019-gf4321180a397-ab15212794 (build-user@build-host) (Android (8508608, based on r450784e) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6), LLD 14.0.7) #1 SMP PREEMPT Wed Apr 15 01:39:41 UTC 2026",
+  "kernel_release": "5.15.194-android13-8-00019-gf4321180a397-ab15212794",
+  "build": "#1 SMP PREEMPT Wed Apr 15 01:39:41 UTC 2026",
+  "compiler": "Android (8508608, based on r450784e) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6), LLD 14.0.7",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
   "id": "b75d5825874ee5e215f72e42",
   "brand": "Redmi",
   "device": "17",
