@@ -16191,6 +16191,27 @@
   "error": null
  },
  {
+  "id": "ou-313e8073918444641ffe",
+  "brand": "Realme",
+  "device": "16 PRO+",
+  "region": "EU",
+  "model": "RMX5131",
+  "version": "RMX5131_17.0.0.110(EX01)",
+  "ota_version": "RMX5131_11.C.22_1220_202611031144",
+  "build_timestamp": "2026-11-03T11:44:00",
+  "md5": "6b6e1b1e4e3e373eef9b751595149562",
+  "size": 8988005567,
+  "origin": "oxygen-updater",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "q-a00e54aed63afbd2e61e",
   "brand": "Realme",
   "device": "16T",

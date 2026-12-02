@@ -15653,6 +15653,27 @@
   "error": null
  },
  {
+  "id": "ou-221b56e3a32ddf6f06ee",
+  "brand": "OnePlus",
+  "device": "NORD CE 6 LITE",
+  "region": "IN",
+  "model": "CPH2943",
+  "version": "CPH2943_17.0.1.210(EX01)",
+  "ota_version": "CPH2943_11.C.08_1080_202611242220",
+  "build_timestamp": "2026-11-24T22:20:00",
+  "md5": "e609fec3d01d7a3ac58a12399cea7940",
+  "size": 8165850282,
+  "origin": "oxygen-updater",
+  "ok": true,
+  "android_version": "17",
+  "linux_version": "Linux version 6.1.172-android14-11-o-gf87ad508a2ff (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Tue Nov 17 15:23:07 UTC 2026",
+  "kernel_release": "6.1.172-android14-11-o-gf87ad508a2ff",
+  "build": "#1 SMP PREEMPT Tue Nov 17 15:23:07 UTC 2026",
+  "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
   "id": "ou-cca12f85d36c83e3f74b",
   "brand": "OnePlus",
   "device": "NORD N20 SE",
@@ -19663,6 +19684,27 @@
   "error": null
  },
  {
+  "id": "ou-7f1ea0cf9dea878e927d",
+  "brand": "OnePlus",
+  "device": "TURBO 6X",
+  "region": "CN",
+  "model": "PYS110",
+  "version": "PYS110_16.0.5.1308(CN01)",
+  "ota_version": "PYS110_11.A.52_0520_202611251434",
+  "build_timestamp": "2026-11-25T14:34:00",
+  "md5": "d6ff2e3c7beb25c9e0e94666916252c1",
+  "size": 8004534689,
+  "origin": "oxygen-updater",
+  "ok": true,
+  "android_version": "16",
+  "linux_version": "Linux version 6.1.157-android14-11-o-g9f3e0d04f8d6 (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Thu Nov 19 10:50:39 UTC 2026",
+  "kernel_release": "6.1.157-android14-11-o-g9f3e0d04f8d6",
+  "build": "#1 SMP PREEMPT Thu Nov 19 10:50:39 UTC 2026",
+  "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
   "id": "vt-cfaf8c33ad470c45e129",
   "brand": "OnePlus",
   "device": "TURBO 6X PRO",
@@ -19766,5 +19808,26 @@
   "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
   "source": "payload.bin",
   "error": null
+ },
+ {
+  "id": "ou-b4a810c81b6465f365f5",
+  "brand": "OnePlus",
+  "device": "TURBO 6X PRO",
+  "region": "CN",
+  "model": "PYR110",
+  "version": "PYR110_17.0.1.201(CN01)",
+  "ota_version": "PYR110_11.C.09_1090_202611242246",
+  "build_timestamp": "2026-11-24T22:46:00",
+  "md5": "0c3307be12b5cdd6ce13f3691bc7a48b",
+  "size": 8606194345,
+  "origin": "oxygen-updater",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
  }
 ]
