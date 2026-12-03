@@ -114,4 +114,4 @@ jobs:
         run: |
           gh release create "$TAG" dist/* --repo "$REPO" --draft --verify-tag \
             --title "OEM-kbv ${TAG#app-}" \
-            --notes "Signed APK of the OEM-KernelBuildVersion app. Signing certificate SHA-256: ${EXPECTED_CERT_SHA256}. Check a download with apksigner verify --print-certs, or with gh attestation verify <file> --repo ${REPO}. The checksums are in SHA256SUMS."
+            --notes "Draft: write the changes since the previous release here."
