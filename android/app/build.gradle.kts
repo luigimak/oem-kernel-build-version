@@ -10,7 +10,10 @@ val releaseKeystore: String? = providers.environmentVariable("OEMKBV_KEYSTORE_FI
 
 android {
   namespace = "io.github.oemkbv"
-  compileSdk = 36
+  // Compose 1.13 / Material3 1.5 / core 1.19 need API 37.1 to compile; targetSdk below stays at 36
+  compileSdk {
+    version = release(37) { minorApiLevel = 1 }
+  }
   defaultConfig {
     applicationId = "io.github.oemkbv"
     minSdk = 26
