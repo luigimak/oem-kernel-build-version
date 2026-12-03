@@ -33,6 +33,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.ClipEntry
 import androidx.compose.ui.platform.LocalClipboard
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLocale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
@@ -40,7 +41,6 @@ import androidx.compose.ui.unit.dp
 import io.github.oemkbv.R
 import io.github.oemkbv.data.DeviceId
 import io.github.oemkbv.data.Firmware
-import java.util.Locale
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -102,7 +102,7 @@ fun DetailScreen(row: Firmware?, favorite: Boolean, onBack: () -> Unit, onToggle
         Field(R.string.field_linux_version, row.linuxVersion, mono = true)
         Field(R.string.field_compiler, row.compiler, mono = true)
         Field(R.string.field_source, row.source)
-        Field(R.string.field_size, if (row.size > 0) stringResource(R.string.size_gib, String.format(Locale.getDefault(), "%.2f", row.size / GIB)) else "")
+        Field(R.string.field_size, if (row.size > 0) stringResource(R.string.size_gib, String.format(LocalLocale.current.platformLocale, "%.2f", row.size / GIB)) else "")
         Field(R.string.field_md5, row.md5, mono = true)
         Field(R.string.field_error, row.error, mono = true, error = true)
 
