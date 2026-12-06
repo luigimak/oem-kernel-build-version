@@ -25190,14 +25190,14 @@
   "md5": "122eb012b8357972e34f4405b5d0c80b",
   "size": 9171932409,
   "origin": "oxygen-updater",
-  "ok": false,
+  "ok": true,
   "android_version": "16",
-  "linux_version": null,
-  "kernel_release": null,
-  "build": null,
-  "compiler": null,
-  "source": null,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "linux_version": "Linux version 6.1.157-android14-11-o-gb97151f644be (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Fri Nov 13 04:16:14 UTC 2026",
+  "kernel_release": "6.1.157-android14-11-o-gb97151f644be",
+  "build": "#1 SMP PREEMPT Fri Nov 13 04:16:14 UTC 2026",
+  "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
+  "source": "payload.bin",
+  "error": null
  },
  {
   "id": "ou-d0c6d77c6f858909a7ce",
@@ -25211,14 +25211,14 @@
   "md5": "5a9cafc8ac1efa1c8ffc88b268384547",
   "size": 8929398552,
   "origin": "oxygen-updater",
-  "ok": false,
+  "ok": true,
   "android_version": "16",
-  "linux_version": null,
-  "kernel_release": null,
-  "build": null,
-  "compiler": null,
-  "source": null,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "linux_version": "Linux version 6.1.157-android14-11-o-gb97151f644be (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Fri Nov 13 04:16:14 UTC 2026",
+  "kernel_release": "6.1.157-android14-11-o-gb97151f644be",
+  "build": "#1 SMP PREEMPT Fri Nov 13 04:16:14 UTC 2026",
+  "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
+  "source": "payload.bin",
+  "error": null
  },
  {
   "id": "ou-23c029bcf7b8b7160350",
