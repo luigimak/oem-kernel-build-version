@@ -357,6 +357,27 @@
   "error": null
  },
  {
+  "id": "ea38f890a8eaf8553d857186",
+  "brand": "POCO",
+  "device": "F7 PRO",
+  "region": "EEA",
+  "model": "ZORN",
+  "version": "OS4.0.2.0.XOKEUXM",
+  "ota_version": "zorn_eea_global-ota_full-OS4.0.2.0.XOKEUXM-user-17.0-43c007dc1b",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 6972941416,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "e633ddc99c2263ab63b79f54",
   "brand": "POCO",
   "device": "F7 ULTRA",

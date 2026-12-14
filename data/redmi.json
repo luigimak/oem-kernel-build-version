@@ -672,6 +672,27 @@
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
+  "id": "fadaca0826b918c98a4e6cff",
+  "brand": "Redmi",
+  "device": "17",
+  "region": "EEA",
+  "model": "LEEDSA",
+  "version": "OS4.0.1.0.XDTEUXM",
+  "ota_version": "leedsa_eea_global-ota_full-OS4.0.1.0.XDTEUXM-user-17.0-4231111939",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 5601315897,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "ef24cfb8ade54e8365c649a7",
   "brand": "Redmi",
   "device": "17 5G",
