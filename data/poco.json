@@ -1531,5 +1531,26 @@
   "compiler": null,
   "source": null,
   "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "id": "5a7959eb4695edd38acef7c0",
+  "brand": "POCO",
+  "device": "X7 PRO",
+  "region": "GLO",
+  "model": "RODIN",
+  "version": "OS4.0.2.0.XOJMIXM",
+  "ota_version": "rodin_global-ota_full-OS4.0.2.0.XOJMIXM-user-17.0-6c47a6158f",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 7313842802,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
  }
 ]
