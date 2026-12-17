@@ -9426,7 +9426,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "no download link"
+  "error": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "id": "q-53b2c21f26c9ffe00073",
@@ -14637,6 +14637,27 @@
   "error": null
  },
  {
+  "id": "q-601d2205a470d0c7b3cc",
+  "brand": "Realme",
+  "device": "15 PRO",
+  "region": "MY",
+  "model": "RMX5101",
+  "version": "RMX5101_15.0.2.442(EX01)",
+  "ota_version": "RMX5101_11.A.59_0590_202510211707",
+  "build_timestamp": "2025-10-21T17:07:00",
+  "md5": "60713d7eafed19b16f8ede16e8e3e3b4",
+  "size": 8152511386,
+  "origin": "ota-query",
+  "ok": true,
+  "android_version": "15",
+  "linux_version": "Linux version 6.6.57-android15-8-g302cb15749a8-ab13157299-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Tue Mar  4 09:04:13 UTC 2025",
+  "kernel_release": "6.6.57-android15-8-g302cb15749a8-ab13157299-4k",
+  "build": "#1 SMP PREEMPT Tue Mar  4 09:04:13 UTC 2025",
+  "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
   "id": "q-f656330ca5f8b578dbb5",
   "brand": "Realme",
   "device": "15 PRO",
@@ -15487,6 +15508,27 @@
   "build_timestamp": "2026-11-04T15:05:00",
   "md5": "c1e24ccd8c0e18d1cf9b1ccaa0c4cc28",
   "size": 8909884234,
+  "origin": "oxygen-updater",
+  "ok": true,
+  "android_version": "17",
+  "linux_version": "Linux version 6.6.118-android15-8-gc4127a25dcf3-ab15863337-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Wed Jul 15 13:58:53 UTC 2026",
+  "kernel_release": "6.6.118-android15-8-gc4127a25dcf3-ab15863337-4k",
+  "build": "#1 SMP PREEMPT Wed Jul 15 13:58:53 UTC 2026",
+  "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
+  "id": "ou-10a2b48745b03b83e2cf",
+  "brand": "Realme",
+  "device": "15 PRO",
+  "region": "RU",
+  "model": "RMX5101",
+  "version": "RMX5101_17.0.0.100(EX01)",
+  "ota_version": "RMX5101_11.F.10_2100_202611041505",
+  "build_timestamp": "2026-11-04T15:05:00",
+  "md5": "f30e30c2cfb23cadd7bbcb9eacee3b4e",
+  "size": 8908239484,
   "origin": "oxygen-updater",
   "ok": true,
   "android_version": "17",
@@ -18160,6 +18202,27 @@
   "linux_version": "Linux version 4.19.191+ (root@dg02-pool06-kvm40) (Android (6443078 based on r383902) clang version 11.0.1 (https://android.googlesource.com/toolchain/llvm-project b397f81060ce6d701042b782172ed13bee898b79), LLD 11.0.1 (/buildbot/tmp/tmp6_m7QH b397f81060ce6d701042b782172ed13bee898b79)) #1 SMP PREEMPT Mon Apr 1 10:30:49 CST 2024",
   "kernel_release": "4.19.191+",
   "build": "#1 SMP PREEMPT Mon Apr 1 10:30:49 CST 2024",
+  "compiler": "Android (6443078 based on r383902) clang version 11.0.1 (https://android.googlesource.com/toolchain/llvm-project b397f81060ce6d701042b782172ed13bee898b79), LLD 11.0.1 (/buildbot/tmp/tmp6_m7QH b397f81060ce6d701042b782172ed13bee898b79)",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
+  "id": "q-e8ce8e980f0295048dda",
+  "brand": "Realme",
+  "device": "9 PRO+",
+  "region": "EU",
+  "model": "RMX3393",
+  "version": "RMX3393_14.0.0.701(EX01)",
+  "ota_version": "RMX3393_11.F.05_2050_202405111704",
+  "build_timestamp": "2024-05-11T17:04:00",
+  "md5": "577821b519f6042d28dca7a0378264b3",
+  "size": 5512437671,
+  "origin": "ota-query",
+  "ok": true,
+  "android_version": "14",
+  "linux_version": "Linux version 4.19.191+ (root@dg02-pool06-kvm17) (Android (6443078 based on r383902) clang version 11.0.1 (https://android.googlesource.com/toolchain/llvm-project b397f81060ce6d701042b782172ed13bee898b79), LLD 11.0.1 (/buildbot/tmp/tmp6_m7QH b397f81060ce6d701042b782172ed13bee898b79)) #1 SMP PREEMPT Sat May 11 15:26:13 CST 2024",
+  "kernel_release": "4.19.191+",
+  "build": "#1 SMP PREEMPT Sat May 11 15:26:13 CST 2024",
   "compiler": "Android (6443078 based on r383902) clang version 11.0.1 (https://android.googlesource.com/toolchain/llvm-project b397f81060ce6d701042b782172ed13bee898b79), LLD 11.0.1 (/buildbot/tmp/tmp6_m7QH b397f81060ce6d701042b782172ed13bee898b79)",
   "source": "payload.bin",
   "error": null
@@ -21732,7 +21795,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "no download link"
+  "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "vt-d66fa64974645a4613bf",
@@ -22134,6 +22197,27 @@
   "error": null
  },
  {
+  "id": "vt-d0563d01429ae18bf81e",
+  "brand": "Realme",
+  "device": "GT NEO6",
+  "region": "CN",
+  "model": "RMX3852",
+  "version": "RMX3852_17.0.1.200(CN01)",
+  "ota_version": "RMX3852_17.0.1.200(CN01)",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 9188219047,
+  "origin": "violettoolbox",
+  "ok": true,
+  "android_version": "17",
+  "linux_version": "Linux version 6.1.157-android14-11-o-gfa18a61ca1b1 (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Sun Oct 18 09:41:36 UTC 2026",
+  "kernel_release": "6.1.157-android14-11-o-gfa18a61ca1b1",
+  "build": "#1 SMP PREEMPT Sun Oct 18 09:41:36 UTC 2026",
+  "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
   "id": "q-86f1e52793ead9a2c3cd",
   "brand": "Realme",
   "device": "GT NEO6",
@@ -22341,7 +22425,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "no download link"
+  "error": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "id": "vt-39b0724b7fbce07f69fa",
@@ -22381,6 +22465,27 @@
   "linux_version": "Linux version 6.1.157-android14-11-o-g9df7da8209dd (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Fri Nov 13 04:18:27 UTC 2026",
   "kernel_release": "6.1.157-android14-11-o-g9df7da8209dd",
   "build": "#1 SMP PREEMPT Fri Nov 13 04:18:27 UTC 2026",
+  "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
+  "id": "vt-7821d5f7dfd51d1dd22e",
+  "brand": "Realme",
+  "device": "GT NEO6 SE",
+  "region": "CN",
+  "model": "RMX3850",
+  "version": "RMX3850_17.0.1.200(CN01)",
+  "ota_version": "RMX3850_17.0.1.200(CN01)",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 9037888256,
+  "origin": "violettoolbox",
+  "ok": true,
+  "android_version": "17",
+  "linux_version": "Linux version 6.1.157-android14-11-o-gfa18a61ca1b1 (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Sun Oct 18 09:41:36 UTC 2026",
+  "kernel_release": "6.1.157-android14-11-o-gfa18a61ca1b1",
+  "build": "#1 SMP PREEMPT Sun Oct 18 09:41:36 UTC 2026",
   "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
   "source": "payload.bin",
   "error": null
@@ -23202,7 +23307,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "no download link"
+  "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "id": "vt-cc5ebd7bba7c3efd33c7",
@@ -28707,6 +28812,27 @@
   "error": null
  },
  {
+  "id": "vt-92a93d178e9c647cc571",
+  "brand": "Realme",
+  "device": "GT7 PRO",
+  "region": "CN",
+  "model": "RMX5010",
+  "version": "RMX5010_17.0.2.300(CN01)",
+  "ota_version": "RMX5010_17.0.2.300(CN01)",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 9757630162,
+  "origin": "violettoolbox",
+  "ok": true,
+  "android_version": "17",
+  "linux_version": "Linux version 6.6.118-android15-8-ge10635625ae9-abogki577807702-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Fri Oct 23 14:59:05 UTC 2026",
+  "kernel_release": "6.6.118-android15-8-ge10635625ae9-abogki577807702-4k",
+  "build": "#1 SMP PREEMPT Fri Oct 23 14:59:05 UTC 2026",
+  "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
   "id": "0aa1fe814612bde243b12aa9",
   "brand": "Realme",
   "device": "GT7 PRO",
@@ -30090,7 +30216,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "vt-44e482f42c278a94f0a8",
@@ -30214,6 +30340,27 @@
   "linux_version": "Linux version 6.6.118-android15-8-gb1422e39c313-abogki552867473-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Fri Sep  4 10:53:44 UTC 2026",
   "kernel_release": "6.6.118-android15-8-gb1422e39c313-abogki552867473-4k",
   "build": "#1 SMP PREEMPT Fri Sep  4 10:53:44 UTC 2026",
+  "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
+  "id": "vt-092fcd69e022ad122832",
+  "brand": "Realme",
+  "device": "GT7 PRO",
+  "region": "CN",
+  "model": "RMX5090",
+  "version": "RMX5090_17.0.2.300(CN01)",
+  "ota_version": "RMX5090_17.0.2.300(CN01)",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 9841946214,
+  "origin": "violettoolbox",
+  "ok": true,
+  "android_version": "17",
+  "linux_version": "Linux version 6.6.118-android15-8-ge10635625ae9-abogki577807702-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Fri Oct 23 14:59:05 UTC 2026",
+  "kernel_release": "6.6.118-android15-8-ge10635625ae9-abogki577807702-4k",
+  "build": "#1 SMP PREEMPT Fri Oct 23 14:59:05 UTC 2026",
   "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
   "source": "payload.bin",
   "error": null
@@ -31117,6 +31264,27 @@
   "linux_version": "Linux version 6.6.118-android15-8-gb1422e39c313-abogki552867473-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Fri Sep  4 10:53:44 UTC 2026",
   "kernel_release": "6.6.118-android15-8-gb1422e39c313-abogki552867473-4k",
   "build": "#1 SMP PREEMPT Fri Sep  4 10:53:44 UTC 2026",
+  "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
+  "id": "vt-bd36c0aa438af1e4f487",
+  "brand": "Realme",
+  "device": "GT8",
+  "region": "CN",
+  "model": "RMX6699",
+  "version": "RMX6699_17.0.2.300(CN01)",
+  "ota_version": "RMX6699_17.0.2.300(CN01)",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 9796453631,
+  "origin": "violettoolbox",
+  "ok": true,
+  "android_version": "17",
+  "linux_version": "Linux version 6.6.118-android15-8-ge10635625ae9-abogki577807702-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Fri Oct 23 14:59:05 UTC 2026",
+  "kernel_release": "6.6.118-android15-8-ge10635625ae9-abogki577807702-4k",
+  "build": "#1 SMP PREEMPT Fri Oct 23 14:59:05 UTC 2026",
   "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
   "source": "payload.bin",
   "error": null
