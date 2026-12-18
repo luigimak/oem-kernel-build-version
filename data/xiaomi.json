@@ -609,6 +609,27 @@
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
+  "id": "a638d634e05efaa245ae48fa",
+  "brand": "Xiaomi",
+  "device": "15 ULTRA",
+  "region": "GLO",
+  "model": "XUANYUAN",
+  "version": "OS4.0.1.0.XOAMIXM",
+  "ota_version": "xuanyuan_global-ota_full-OS4.0.1.0.XOAMIXM-user-17.0-9012583f77",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 9568342493,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "aed2fc9ee89e8273a15076d1",
   "brand": "Xiaomi",
   "device": "15T",

@@ -1281,6 +1281,27 @@
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
+  "id": "8e2a87ef8af1492d15d076ca",
+  "brand": "Redmi",
+  "device": "NOTE 14 PRO",
+  "region": "GLO",
+  "model": "OBSIDIAN",
+  "version": "OS4.0.2.0.XOFMIXM",
+  "ota_version": "obsidian_global-ota_full-OS4.0.2.0.XOFMIXM-user-17.0-3ebc6443df",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 5902273094,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "d8fd5950cbca0a6d5277cf0c",
   "brand": "Redmi",
   "device": "NOTE 14 PRO 5G",
