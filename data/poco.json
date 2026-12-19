@@ -588,6 +588,27 @@
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
+  "id": "d3d8da918ebec2e2031825e9",
+  "brand": "POCO",
+  "device": "F7 ULTRA",
+  "region": "RU",
+  "model": "MIRO",
+  "version": "OS4.0.1.0.XOMRUXM",
+  "ota_version": "miro_ru_global-ota_full-OS4.0.1.0.XOMRUXM-user-17.0-4996424a5c",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 8171580216,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "329601438b00eda87b7e883b",
   "brand": "POCO",
   "device": "F9 PRO",

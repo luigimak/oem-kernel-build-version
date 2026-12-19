@@ -336,6 +336,27 @@
   "error": null
  },
  {
+  "id": "7f8c55b8041a7429f604ef3e",
+  "brand": "Redmi",
+  "device": "13C 5G",
+  "region": "EEA",
+  "model": "AIR",
+  "version": "OS2.0.218.0.VGQEUXM",
+  "ota_version": "air_eea_global-ota_full-OS2.0.218.0.VGQEUXM-user-15.0-383fcee3de",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 4903832161,
+  "origin": "catalog",
+  "ok": true,
+  "android_version": "15",
+  "linux_version": "Linux version 5.15.194-android13-8-00038-g853eb7b6b965-ab15936612 (build-user@build-host) (Android (8508608, based on r450784e) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6), LLD 14.0.7) #1 SMP PREEMPT Fri Jul 24 14:10:46 UTC 2026",
+  "kernel_release": "5.15.194-android13-8-00038-g853eb7b6b965-ab15936612",
+  "build": "#1 SMP PREEMPT Fri Jul 24 14:10:46 UTC 2026",
+  "compiler": "Android (8508608, based on r450784e) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6), LLD 14.0.7",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
   "id": "b9441180519f3e64528da660",
   "brand": "Redmi",
   "device": "15C 5G",
