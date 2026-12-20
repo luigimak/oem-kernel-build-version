@@ -14700,6 +14700,27 @@
   "error": null
  },
  {
+  "id": "q-4c9fe2e27d279fd2ae4e",
+  "brand": "Realme",
+  "device": "15 PRO",
+  "region": "TH",
+  "model": "RMX5101",
+  "version": "RMX5101_15.0.2.442(EX01)",
+  "ota_version": "RMX5101_11.A.59_0590_202510211707",
+  "build_timestamp": "2025-10-21T17:07:00",
+  "md5": "2f640ea946bff83b2d41bf6aa6863659",
+  "size": 7909766485,
+  "origin": "ota-query",
+  "ok": true,
+  "android_version": "15",
+  "linux_version": "Linux version 6.6.57-android15-8-g302cb15749a8-ab13157299-4k (kleaf@build-host) (Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0) #1 SMP PREEMPT Tue Mar  4 09:04:13 UTC 2025",
+  "kernel_release": "6.6.57-android15-8-g302cb15749a8-ab13157299-4k",
+  "build": "#1 SMP PREEMPT Tue Mar  4 09:04:13 UTC 2025",
+  "compiler": "Android (11368308, +pgo, +bolt, +lto, +mlgo, based on r510928) clang version 18.0.0 (https://android.googlesource.com/toolchain/llvm-project 477610d4d0d988e69dbc3fae4fe86bff3f07f2b5), LLD 18.0.0",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
   "id": "q-f656330ca5f8b578dbb5",
   "brand": "Realme",
   "device": "15 PRO",
