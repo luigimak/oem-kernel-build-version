@@ -27,6 +27,7 @@
 | Realme | 11 5G | RMX3780 | BR<br>EU<br>IN<br>LATAM<br>MEA<br>MY<br>SA<br>TH<br>TW | A14 | RMX3780_14.0.0.320(EX01) | `5.15.149-android13-8-o-g16d316677e2c` | `#1 SMP PREEMPT Fri Jan 24 09:58:50 UTC 2025` |
 | Realme | 11 5G | RMX3780 | BR<br>EU<br>IN | A15 | RMX3780_15.0.0.1910(EX01) | `5.15.180-android13-8-o-g88bbcb96ee5e` | `#1 SMP PREEMPT Fri Mar 27 08:54:10 UTC 2026` |
 | Realme | 11 5G | RMX3780 | BR<br>EU<br>IN<br>LATAM<br>MEA<br>MY<br>SA<br>TH<br>TW | A15<br>A15 | RMX3780_15.0.0.2000(EX01)<br>RMX3780_15.0.0.2010(EX01) | `5.15.197-android13-8-o-g493993bcda24` | `#1 SMP PREEMPT Sat Oct 10 09:12:29 UTC 2026` |
+| Realme | 11 5G | RMX3780 | BR<br>EU<br>LATAM<br>MEA<br>MY<br>SA<br>TH<br>TW | A15 | RMX3780_15.0.0.2200(EX01) | `5.15.197-android13-8-o-gc3f6e2b0ef85` | `#1 SMP PREEMPT Fri Nov 6 13:18:03 UTC 2026` |
 | Realme | 11 PRO 5G | RMX3770<br>RMX3771 | CN<br>EU | A14<br>A14 | RMX3770_14.0.0.912(CN01)<br>RMX3771_14.0.0.912(EX01) | `4.19.191+` | `#1 SMP PREEMPT Thu Nov 21 21:06:46 CST 2024` |
 | Realme | 11 PRO 5G | RMX3771 | ID<br>MEA<br>MY<br>RU<br>SA<br>TH<br>TR<br>TW | A14 | RMX3771_14.0.0.915(EX01) | `4.19.191+` | `#1 SMP PREEMPT Mon Jan 20 17:21:48 CST 2025` |
 | Realme | 11 PRO 5G | RMX3770 | CN | A14 | RMX3770_14.0.0.915(CN01) | `4.19.191+` | `#1 SMP PREEMPT Wed Feb 12 17:34:44 CST 2025` |
@@ -44,6 +45,7 @@
 | Realme | 11X 5G | RMX3785 | BR<br>IN<br>LATAM<br>MY<br>SA<br>TH<br>TW | A14 | RMX3785_14.0.0.320(EX01) | `5.15.149-android13-8-o-g16d316677e2c` | `#1 SMP PREEMPT Fri Jan 24 09:58:50 UTC 2025` |
 | Realme | 11X 5G | RMX3785 | BR<br>IN | A15 | RMX3785_15.0.0.1910(EX01) | `5.15.180-android13-8-o-g88bbcb96ee5e` | `#1 SMP PREEMPT Fri Mar 27 08:54:10 UTC 2026` |
 | Realme | 11X 5G | RMX3785 | BR<br>IN<br>LATAM<br>MY<br>SA<br>TH<br>TW | A15<br>A15 | RMX3785_15.0.0.2000(EX01)<br>RMX3785_15.0.0.2010(EX01) | `5.15.197-android13-8-o-g493993bcda24` | `#1 SMP PREEMPT Sat Oct 10 09:12:29 UTC 2026` |
+| Realme | 11X 5G | RMX3785 | LATAM<br>MY<br>SA<br>TH<br>TW | A15 | RMX3785_15.0.0.2200(EX01) | `5.15.197-android13-8-o-gc3f6e2b0ef85` | `#1 SMP PREEMPT Fri Nov 6 13:18:03 UTC 2026` |
 | Realme | 12 | RMX3999 | MX<br>VN | A14<br>A14 | RMX3999_14.0.1.521(EX01)<br>RMX3999_14.0.1.524(EX01) | `5.15.123-android13-8-o-gc06f7fc315bf` | `#1 SMP PREEMPT Sun Jun 9 13:05:21 UTC 2024` |
 | Realme | 12 | RMX3999 | IN | A14 | RMX3999_14.0.1.516(EX01) | `5.15.149-android13-8-o-g0c825e5539f2` | `#1 SMP PREEMPT Thu Jan 2 02:03:03 UTC 2025` |
 | Realme | 12 | RMX3999 | EU<br>IN | A15<br>A15 | RMX3999_15.0.0.1600(EX01)<br>RMX3999_15.0.0.1610(EX01) | `5.15.167-android13-8-o-gfc2b713b973e` | `#1 SMP PREEMPT Fri Jul 18 11:01:49 UTC 2025` |
@@ -128,7 +130,7 @@
 | Realme | 15 | RMX5106 | IN<br>KZ | A15 | RMX5106_15.0.2.710(EX01) | `6.1.115-android14-11-o-gae6c35f42659` | `#1 SMP PREEMPT Tue Nov 18 17:02:18 UTC 2025` |
 | Realme | 15 | RMX5106 | IN | A16 | RMX5106_16.0.5.1200(EX01) | `6.1.157-android14-11-o-g937ed067d568` | `#1 SMP PREEMPT Tue Aug 11 08:40:02 UTC 2026` |
 | Realme | 15 | RMX5106 | BR<br>ID<br>IN<br>KZ<br>LATAM<br>LK<br>MEA<br>MY<br>PH<br>RU<br>SA<br>TH<br>TW<br>VN | A16 | RMX5106_16.0.5.1300(EX01) | `6.1.157-android14-11-o-g04aa9936c95f` | `#1 SMP PREEMPT Wed Sep 30 07:26:40 UTC 2026` |
-| Realme | 15 | RMX5106 | BR<br>ID<br>KZ<br>LATAM<br>LK<br>MEA<br>MY<br>PH<br>SA<br>TH<br>TW<br>VN | A17 | RMX5106_17.0.0.100(EX01) | `6.1.157-android14-11-o-gaccc8f0633f8` | `#1 SMP PREEMPT Thu Nov  5 14:32:07 UTC 2026` |
+| Realme | 15 | RMX5106 | BR<br>ID<br>IN<br>KZ<br>LATAM<br>LK<br>MEA<br>MY<br>PH<br>SA<br>TH<br>TW<br>VN | A17 | RMX5106_17.0.0.100(EX01) | `6.1.157-android14-11-o-gaccc8f0633f8` | `#1 SMP PREEMPT Thu Nov  5 14:32:07 UTC 2026` |
 | Realme | 15 5G | RMX5105 | CN | A15 | RMX5105_15.0.2.720(CN01) | `6.1.115-android14-11-o-gae6c35f42659` | `#1 SMP PREEMPT Tue Nov 18 18:01:01 UTC 2025` |
 | Realme | 15 5G | RMX5105 | CN | A16 | RMX5105_16.0.5.1300(CN01) | `6.1.157-android14-11-o-g2caca2ebbfd3` | `#1 SMP PREEMPT Wed Sep 30 07:11:55 UTC 2026` |
 | Realme | 15 PRO | RMX5100<br>RMX5101 | BR<br>CN<br>ID<br>IN<br>LK<br>MEA<br>MY<br>RU<br>TH<br>TR<br>TW | A15<br>A15<br>A15<br>A15 | RMX5101_15.0.2.441(EX01)<br>RMX5101_15.0.2.442(EX01)<br>RMX5100_15.0.2.532(CN01)<br>RMX5101_15.0.2.366(EX01) | `6.6.57-android15-8-g302cb15749a8-ab13157299-4k` | `#1 SMP PREEMPT Tue Mar  4 09:04:13 UTC 2025` |
@@ -222,6 +224,7 @@
 | Realme | GT NEO 5 SE | RMX3700 | CN | A16<br>A16 | RMX3700_16.0.3.503(CN01)<br>RMX3700_16.0.3.502(CN01) | `5.10.236-android12-9-o-g8932cf0932e1` | `#1 SMP PREEMPT Tue Mar 17 08:56:09 UTC 2026` |
 | Realme | GT NEO 5 SE | RMX3700 | CN | A16 | RMX3700_16.0.5.1000(CN01) | `5.10.236-android12-9-o-g74d132f4467a` | `#1 SMP PREEMPT Fri Apr 10 03:27:19 UTC 2026` |
 | Realme | GT NEO 5 SE | RMX3700<br>RMX3701 | CN<br>MEA | A16<br>A16<br>A16<br>A16 | RMX3700_16.0.5.1310(CN01)<br>RMX3701_16.0.5.1300(EX01)<br>RMX3700_16.0.5.1300(CN01)<br>RMX3701_16.0.5.1310(EX01) | `5.10.246-android12-9-o-g931a7e2ba585` | `#1 SMP PREEMPT Thu Aug 13 10:46:39 UTC 2026` |
+| Realme | GT NEO 5 SE | RMX3700 | CN | A16 | RMX3700_16.0.5.1600(CN01) | `5.10.246-android12-9-o-gcaa3306e4ef1` | `#1 SMP PREEMPT Thu Oct 8 15:50:54 UTC 2026` |
 | Realme | GT NEO3 150W | RMX3562 | CN | A14 | RMX3562_14.0.0.523(CN01) | `5.10.168-android12-9-o-gfe2d8ffc60e6` | `#1 SMP PREEMPT Fri Jan 19 08:36:55 UTC 2024` |
 | Realme | GT NEO3 150W | RMX3562 | CN | A14 | RMX3562_14.0.0.932(CN01) | `5.10.209-android12-9-o-g2a9a714f7ee6` | `#1 SMP PREEMPT Thu Mar 13 04:17:13 UTC 2025` |
 | Realme | GT NEO5 240W | RMX3708 | CN | A14 | RMX3708_14.0.0.900(CN01) | `5.10.198-android12-9-o-g9879b9c8974a` | `#1 SMP PREEMPT Wed Jul 10 12:31:20 UTC 2024` |
@@ -392,6 +395,7 @@
 | Realme | GT7 | RMX6688 | CN | A17 | RMX6688_17.0.0.100(CN01) | `6.6.118-android15-8-g9bc34d5b0c79-abogki537459655-4k` | `#1 SMP PREEMPT Wed Jul 22 09:32:35 UTC 2026` |
 | Realme | GT7 | RMX6688 | CN | A17 | RMX6688_17.0.1.200(CN01) | `6.6.118-android15-8-gb1422e39c313-abogki552867473-4k` | `#1 SMP PREEMPT Fri Sep  4 10:53:44 UTC 2026` |
 | Realme | GT7 | RMX5061 | BR<br>EU<br>ID<br>IN<br>LATAM<br>MEA<br>MX<br>MY<br>PH<br>SA<br>TH<br>TW | A16 | RMX5061_16.0.10.500(EX01) | `6.1.157-android14-11-o-g78d995d4a8ab` | `#1 SMP PREEMPT Thu Sep 10 12:00:30 UTC 2026` |
+| Realme | GT7 | RMX6688 | CN | A17 | RMX6688_17.0.2.300(CN01) | `6.6.118-android15-8-gec30016c2cfd-abogki573470180-4k` | `#1 SMP PREEMPT Sun Oct  4 12:33:11 UTC 2026` |
 | Realme | GT7 | RMX5061 | EU<br>ID<br>IN<br>MY<br>RU<br>SA<br>TH<br>TW | A17 | RMX5061_17.0.0.105(EX01) | `6.1.157-android14-11-o-gd9fcbfbcb18a` | `#1 SMP PREEMPT Wed Oct 21 16:42:06 UTC 2026` |
 | Realme | GT7 | RMX5061 | EU<br>IN<br>MY<br>RU<br>SA<br>TH<br>TW | A17 | RMX5061_17.0.1.200(EX01) | `6.1.172-android14-11-o-gf87ad508a2ff` | `#1 SMP PREEMPT Fri Nov 13 10:29:46 UTC 2026` |
 | Realme | GT7 PRO | RMX5011 | EU<br>IN | A15 | RMX5011_15.0.0.270(EX01) | `6.6.30-android15-8-g0261dbe3cf7e-ab12786384-4k` | `#1 SMP PREEMPT Wed Dec 11 19:16:38 UTC 2024` |
