@@ -23982,6 +23982,27 @@
   "error": null
  },
  {
+  "id": "vt-7a914b35dcd2c94345ea",
+  "brand": "Realme",
+  "device": "GT NEO7X",
+  "region": "CN",
+  "model": "RMX5071",
+  "version": "RMX5071_17.0.1.200(CN01)",
+  "ota_version": "RMX5071_17.0.1.200(CN01)",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 8073706908,
+  "origin": "violettoolbox",
+  "ok": true,
+  "android_version": "17",
+  "linux_version": "Linux version 6.1.157-android14-11-o-g319e6d634137 (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Mon Nov 16 13:55:02 UTC 2026",
+  "kernel_release": "6.1.157-android14-11-o-g319e6d634137",
+  "build": "#1 SMP PREEMPT Mon Nov 16 13:55:02 UTC 2026",
+  "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
   "id": "q-8549f1e98931e0cc665a",
   "brand": "Realme",
   "device": "GT NEO7X",
@@ -30615,7 +30636,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "id": "vt-44e482f42c278a94f0a8",
