@@ -2373,6 +2373,27 @@
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
+  "id": "23c0e5dbcd6d5ef876fc31c2",
+  "brand": "Redmi",
+  "device": "NOTE 17 PRO 5G",
+  "region": "GLO",
+  "model": "IOLITE",
+  "version": "OS4.0.8.0.XDQMIXM",
+  "ota_version": "iolite_global-ota_full-OS4.0.8.0.XDQMIXM-user-17.0-bbabcb2393",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 5917422727,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "bae3176f8da1524ba893926a",
   "brand": "Redmi",
   "device": "NOTE 17 PRO MAX 5G",

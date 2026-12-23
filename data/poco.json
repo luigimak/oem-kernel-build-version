@@ -840,6 +840,27 @@
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
+  "id": "05862f0d013fdfb4242f2fca",
+  "brand": "POCO",
+  "device": "F9 PRO",
+  "region": "GLO",
+  "model": "ATHENS",
+  "version": "OS4.0.5.0.XPIMIXM",
+  "ota_version": "athens_global-ota_full-OS4.0.5.0.XPIMIXM-user-17.0-cdf64cfefb",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 9091438982,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "5c66116ea45af5664469252a",
   "brand": "POCO",
   "device": "F9 ULTRA",
