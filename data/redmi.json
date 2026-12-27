@@ -2142,6 +2142,27 @@
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
+  "id": "3a0399b8387f5d4fa3b0d351",
+  "brand": "Redmi",
+  "device": "NOTE 17",
+  "region": "GLO",
+  "model": "ZEPHYR",
+  "version": "OS4.0.5.0.XBUMIXM",
+  "ota_version": "zephyr_global-ota_full-OS4.0.5.0.XBUMIXM-user-17.0-12f9abd297",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 5823201416,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "92b3c1e164aa3fd0fbf8c23e",
   "brand": "Redmi",
   "device": "NOTE 17 5G",
