@@ -1365,6 +1365,27 @@
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
+  "id": "9f5b3501f13d356be18651a2",
+  "brand": "Xiaomi",
+  "device": "15T PRO",
+  "region": "TW",
+  "model": "KLIMT",
+  "version": "OS4.0.1.0.XOSTWXM",
+  "ota_version": "klimt_tw_global-ota_full-OS4.0.1.0.XOSTWXM-user-17.0-b5ff0aae8c",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 7610670068,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "17",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
   "id": "d8ee304516d90beafa8aee3e",
   "brand": "Xiaomi",
   "device": "17",
