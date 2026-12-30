@@ -4215,7 +4215,7 @@
   "error": null,
   "android_version": "15",
   "size": 7514865637,
-  "md5": ""
+  "md5": "2bbed39cc6bcf27f3cae7a651c54fee7"
  },
  {
   "id": "81d9dbfcb3bdb2cec84bb11d",
@@ -4235,7 +4235,7 @@
   "error": null,
   "android_version": "15",
   "size": 7573205613,
-  "md5": ""
+  "md5": "a7e3d9e38b3b66e2d72525858482796f"
  },
  {
   "id": "715619bd48574028cfd7974c",
@@ -4745,7 +4745,7 @@
   "error": null,
   "android_version": "15",
   "size": 7177003949,
-  "md5": ""
+  "md5": "ebe51460e13e7bbae7905cd79c07b09d"
  },
  {
   "id": "1a9c5d70fe62f1ec1e8c3e52",
@@ -4765,7 +4765,7 @@
   "error": null,
   "android_version": "15",
   "size": 7204718308,
-  "md5": ""
+  "md5": "ebe51460e13e7bbae7905cd79c07b09d"
  },
  {
   "id": "a3608d7a179a1933aec3a6ba",
@@ -5889,7 +5889,7 @@
   "error": null,
   "android_version": "15",
   "size": 8130772778,
-  "md5": ""
+  "md5": "bdf84a5a2a209d4fa1f546fed820d01c"
  },
  {
   "id": "56c81cc77b623fdfa1bdc952",
@@ -5909,7 +5909,7 @@
   "error": null,
   "android_version": "15",
   "size": 8195143580,
-  "md5": ""
+  "md5": "bf5cc5ab6653741a35f3f42bdd2081ca"
  },
  {
   "id": "31c3b7d4f93609eb063ecc85",
@@ -5929,7 +5929,7 @@
   "error": null,
   "android_version": "15",
   "size": 8214996667,
-  "md5": ""
+  "md5": "aeacbcf1b173abc12de66368e45087f7"
  },
  {
   "id": "b0737edcfba6b7a3174d5b71",
@@ -6459,7 +6459,7 @@
   "error": null,
   "android_version": "15",
   "size": 6929214759,
-  "md5": ""
+  "md5": "c0a7c5363c15bb31d5bcca7553f7f4c9"
  },
  {
   "id": "f946396bd303c8a2b3b8d11d",
@@ -7004,7 +7004,7 @@
   "error": null,
   "android_version": "15",
   "size": 7240034284,
-  "md5": ""
+  "md5": "78fa8aba33757d486ff17a621dec9a7a"
  },
  {
   "id": "8b1cfccf15a97fb7abdb2874",
@@ -7024,7 +7024,7 @@
   "error": null,
   "android_version": "15",
   "size": 7294714259,
-  "md5": ""
+  "md5": "3603fa27d91cc4331d34ebd2d5ae6b4c"
  },
  {
   "id": "b1ffccc74c6077064a7e1b1b",
@@ -7607,7 +7607,7 @@
   "error": null,
   "android_version": "15",
   "size": 7791583568,
-  "md5": ""
+  "md5": "ab462b2c3e44b5b880b314f112656429"
  },
  {
   "id": "0eace9591aed0290cffb7f39",
@@ -7627,7 +7627,7 @@
   "error": null,
   "android_version": "15",
   "size": 7855415639,
-  "md5": ""
+  "md5": "ee15759a9951f600c3de23b3145772b9"
  },
  {
   "id": "f1190341d2e3a1b4acca4424",
@@ -7647,7 +7647,7 @@
   "error": null,
   "android_version": "15",
   "size": 7871187337,
-  "md5": ""
+  "md5": "8f3c572fc97ec177bc66f0e1ac68682a"
  },
  {
   "id": "3e2de78118bcf0efc5041bcb",
@@ -11379,7 +11379,7 @@
   "error": null,
   "android_version": "15",
   "size": 7946251029,
-  "md5": ""
+  "md5": "76bf3492b65224f2616a016502dd00a1"
  },
  {
   "id": "a09f53fa5f4d10a6e5ef3669",
@@ -11399,7 +11399,7 @@
   "error": null,
   "android_version": "15",
   "size": 8005941571,
-  "md5": ""
+  "md5": "674ca2648adfc246d6da3a463c85d351"
  },
  {
   "id": "439e43f3f90a15c5c8ac943d",
@@ -11680,7 +11680,7 @@
   "error": null,
   "android_version": "15",
   "size": 7779078352,
-  "md5": ""
+  "md5": "daf2fd211b52eee54d34f9c8f3b818be"
  },
  {
   "id": "7f89978300618b9ca0288d25",
@@ -13610,6 +13610,27 @@
   "linux_version": "Linux version 5.15.197-android13-8-o-g4c74aa87d4f6 (build-user@build-host) (Android (8508608, based on r450784e) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6), LLD 14.0.7) #1 SMP PREEMPT Thu Nov 5 09:27:39 UTC 2026",
   "kernel_release": "5.15.197-android13-8-o-g4c74aa87d4f6",
   "build": "#1 SMP PREEMPT Thu Nov 5 09:27:39 UTC 2026",
+  "compiler": "Android (8508608, based on r450784e) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6), LLD 14.0.7",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
+  "id": "ou-5d4e2b6fee69e7d064ad",
+  "brand": "OnePlus",
+  "device": "N6",
+  "region": "IN",
+  "model": "CPH2955",
+  "version": "CPH2955_16.0.10.801(EX01)",
+  "ota_version": "CPH2955_11.A.29_0290_202612161736",
+  "build_timestamp": "2026-12-16T17:36:00",
+  "md5": "d5639e7d4bf367ee7f8bd3b6acc0ec41",
+  "size": 6367921607,
+  "origin": "oxygen-updater",
+  "ok": true,
+  "android_version": "16",
+  "linux_version": "Linux version 5.15.197-android13-8-o-g727373249999 (build-user@build-host) (Android (8508608, based on r450784e) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6), LLD 14.0.7) #1 SMP PREEMPT Wed Sep 30 10:26:29 UTC 2026",
+  "kernel_release": "5.15.197-android13-8-o-g727373249999",
+  "build": "#1 SMP PREEMPT Wed Sep 30 10:26:29 UTC 2026",
   "compiler": "Android (8508608, based on r450784e) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6), LLD 14.0.7",
   "source": "payload.bin",
   "error": null
@@ -16950,6 +16971,27 @@
   "linux_version": "Linux version 6.1.157-android14-11-o-gdeed0ebc8d5d (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Wed Oct 14 16:30:53 UTC 2026",
   "kernel_release": "6.1.157-android14-11-o-gdeed0ebc8d5d",
   "build": "#1 SMP PREEMPT Wed Oct 14 16:30:53 UTC 2026",
+  "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
+  "source": "payload.bin",
+  "error": null
+ },
+ {
+  "id": "q-151a072d22e802a94fab",
+  "brand": "OnePlus",
+  "device": "NORD CE 6 LITE",
+  "region": "IN",
+  "model": "CPH2943",
+  "version": "CPH2943_16.0.5.1301(EX01)",
+  "ota_version": "CPH2943_11.A.43_0430_202611122238",
+  "build_timestamp": "2026-11-12T22:38:00",
+  "md5": "d4a67f1aa736202de18c56680f82d103",
+  "size": 7783008666,
+  "origin": "ota-query",
+  "ok": true,
+  "android_version": "16",
+  "linux_version": "Linux version 6.1.157-android14-11-o-g870321d4f1dd (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Thu Nov 12 13:27:22 UTC 2026",
+  "kernel_release": "6.1.157-android14-11-o-g870321d4f1dd",
+  "build": "#1 SMP PREEMPT Thu Nov 12 13:27:22 UTC 2026",
   "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
   "source": "payload.bin",
   "error": null
