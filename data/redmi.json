@@ -3232,5 +3232,26 @@
   "compiler": null,
   "source": null,
   "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "id": "4146a7a4db35375ae32ecc9e",
+  "brand": "Redmi",
+  "device": "PAD 2 4G",
+  "region": "GLO",
+  "model": "KOTO",
+  "version": "OS3.0.307.0.WOWMIXM",
+  "ota_version": "koto_global-ota_full-OS3.0.307.0.WOWMIXM-user-16.0-263974de6a",
+  "build_timestamp": "",
+  "md5": "",
+  "size": 5535331209,
+  "origin": "catalog",
+  "ok": false,
+  "android_version": "16",
+  "linux_version": null,
+  "kernel_release": null,
+  "build": null,
+  "compiler": null,
+  "source": null,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
  }
 ]
