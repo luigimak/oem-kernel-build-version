@@ -1425,7 +1425,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "no download link"
+  "error": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "id": "q-732df435624d677d586c",
@@ -14963,14 +14963,14 @@
   "md5": "d6059166f809d22f9de501b7e8936a77",
   "size": 8690372801,
   "origin": "oxygen-updater",
-  "ok": false,
+  "ok": true,
   "android_version": "17",
-  "linux_version": null,
-  "kernel_release": null,
-  "build": null,
-  "compiler": null,
-  "source": null,
-  "error": "RemoteDisconnected: Remote end closed connection without response"
+  "linux_version": "Linux version 6.1.172-android14-11-o-gf87ad508a2ff (build-user@build-host) (Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2) #1 SMP PREEMPT Thu Dec 17 10:44:00 UTC 2026",
+  "kernel_release": "6.1.172-android14-11-o-gf87ad508a2ff",
+  "build": "#1 SMP PREEMPT Thu Dec 17 10:44:00 UTC 2026",
+  "compiler": "Android (10087095, +pgo, +bolt, +lto, -mlgo, based on r487747c) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-project d9f89f4d16663d5012e5c09495f3b30ece3d2362), LLD 17.0.2",
+  "source": "payload.bin",
+  "error": null
  },
  {
   "id": "ou-398e141c8db39a76fbf3",
@@ -26058,7 +26058,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "no download link"
+  "error": "HTTPError: HTTP Error 404: Not Found"
  },
  {
   "id": "vt-5f35bdf880b91a5b46fb",
@@ -32358,7 +32358,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "no download link"
+  "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "id": "vt-44e482f42c278a94f0a8",
@@ -39036,6 +39036,6 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "no download link"
+  "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
