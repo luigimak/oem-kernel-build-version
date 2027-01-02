@@ -24798,7 +24798,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "vt-cc5ebd7bba7c3efd33c7",
@@ -32358,7 +32358,7 @@
   "build": null,
   "compiler": null,
   "source": null,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
+  "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "vt-44e482f42c278a94f0a8",
